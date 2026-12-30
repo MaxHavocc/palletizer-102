@@ -9,7 +9,7 @@
     }
   ],
   "visibility": "private",
-  "url": "",
+  "url": "https://github.com/MaxHavocc/palletizer-102",
   "description": "Palletizer generic service for Viam 102.",
   "markdown_link": "README.md",
   "entrypoint": "dist/main",
